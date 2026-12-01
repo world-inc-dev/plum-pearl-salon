@@ -14,3 +14,101 @@
 .band-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;z-index:-2}
 .quote-band:before{content:"";position:absolute;inset:0;background:rgba(48,13,39,.78);z-index:-1}
 .quote-band-content{position:relative;z-index:1}
+
+
+/* CLEAR WHITE GLASS DESIGN — Plum & Pearl */
+:root {
+  --glass-white: rgba(255, 255, 255, 0.42);
+  --glass-white-strong: rgba(255, 255, 255, 0.62);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-shadow: 0 14px 44px rgba(57, 30, 48, 0.10);
+}
+body {
+  background:
+    radial-gradient(ellipse at 12% 8%, rgba(211, 185, 205, .34), transparent 38%),
+    radial-gradient(ellipse at 88% 36%, rgba(225, 207, 179, .30), transparent 42%),
+    linear-gradient(135deg, #f7f4f8 0%, #fdfbf8 48%, #f2edf2 100%);
+  background-attachment: fixed;
+}
+.announcement {
+  background: rgba(255,255,255,.48);
+  color: #4b1238;
+  border-bottom: 1px solid rgba(255,255,255,.8);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.site-header {
+  background: rgba(255,255,255,.56);
+  border-bottom: 1px solid rgba(255,255,255,.78);
+  box-shadow: 0 8px 30px rgba(48,18,42,.055);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+}
+.main-nav .nav-cta {
+  background: rgba(75,18,56,.88);
+  border: 1px solid rgba(255,255,255,.45);
+  box-shadow: 0 6px 18px rgba(75,18,56,.14);
+}
+.intro, .services, .gallery, .contact {
+  background: transparent;
+}
+.intro-kicker, .values, .contact-heading, .contact-bottom {
+  border-color: rgba(102,72,91,.16);
+}
+.service-card, .booking-form {
+  background: rgba(255,255,255,.48);
+  border: 1px solid rgba(255,255,255,.82);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+}
+.service-info {
+  background: rgba(255,255,255,.10);
+}
+.quote-band {
+  background: rgba(75,18,56,.84);
+  border-top: 1px solid rgba(255,255,255,.34);
+  border-bottom: 1px solid rgba(255,255,255,.34);
+}
+.booking {
+  background: linear-gradient(135deg, rgba(75,18,56,.88), rgba(104,42,82,.82));
+  border-top: 1px solid rgba(255,255,255,.35);
+  border-bottom: 1px solid rgba(255,255,255,.35);
+}
+.booking-form {
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(255,255,255,.92);
+}
+.booking-form input, .booking-form select, .booking-form textarea {
+  background: rgba(255,255,255,.76);
+  border: 1px solid rgba(255,255,255,.95);
+  box-shadow: inset 0 1px 3px rgba(60,35,55,.035);
+}
+.contact {
+  background: rgba(255,255,255,.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+footer {
+  background: rgba(45,18,39,.90);
+  border-top: 1px solid rgba(255,255,255,.35);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.gallery-item {
+  border: 1px solid rgba(255,255,255,.75);
+  box-shadow: 0 10px 30px rgba(50,25,45,.10);
+}
+.hero-shade {
+  background: linear-gradient(90deg, rgba(42,12,34,.78) 0%, rgba(58,20,48,.52) 48%, rgba(58,20,48,.12) 100%);
+}
+@media(max-width:680px) {
+  .main-nav {
+    background: rgba(255,255,255,.84);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+  }
+  .service-card, .booking-form {
+    background: rgba(255,255,255,.72);
+  }
+}
