@@ -354,3 +354,27 @@ img, video, iframe {
   .booking { padding-left: 14px; padding-right: 14px; }
   .booking-form { padding: 19px 13px; }
 }
+
+
+/* Premium Plum & Pearl identity and service refinements */
+.brand { gap: 12px; flex-shrink: 0; }
+.brand-mark { width: 50px; height: 50px; flex: 0 0 50px; border: 0; padding: 0; color: var(--plum); display: grid; place-items: center; }
+.brand-mark svg { display: block; width: 100%; height: 100%; }
+.brand-name { display: flex; align-items: baseline; gap: 5px; flex-wrap: wrap; column-gap: 5px; row-gap: 0; font-size: 14px; font-weight: 700; letter-spacing: .13em; color: var(--plum); white-space: nowrap; }
+.brand-name i { color: #b18a54; font-style: normal; font-family: "Playfair Display",serif; font-size: 17px; }
+.brand-name .brand-plum { color: #4b1238; }
+.brand-name .brand-pearl { color: #9b754b; }
+.brand-name small { display: block; flex-basis: 100%; margin-top: 4px; text-align: left; font-size: 7px; letter-spacing: .25em; color: #77616e; }
+.main-nav { gap: clamp(14px, 2vw, 28px); }
+.main-nav > a { font-size: 11px; font-weight: 600; letter-spacing: .035em; color: #45313f; transition: color .2s ease; }
+.main-nav > a:hover { color: #a77d45; }
+.main-nav .nav-cta { background: #4b1238; color: #fff; border: 1px solid rgba(198,161,106,.45); box-shadow: 0 7px 18px rgba(75,18,56,.13); }
+.main-nav .nav-cta:hover { background: #64234f; color: #fff; }
+.nav-cta span { color: #e8d5b3; }
+.shaving { background-image: url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85"); background-position: center; }
+.service-info h3 { color: #4b1238; }
+.service-info h3, .intro h2, .section-heading h2, .contact h2 { text-wrap: balance; }
+.intro h2 em, .section-heading h2 em, .contact h2 em { color: #9b7047; }
+@media (max-width: 900px) { .site-header { padding-left: 4%; padding-right: 4%; } .main-nav { gap: 12px; } .main-nav > a { font-size: 10px; } }
+@media (max-width: 680px) { .site-header { padding: 0 15px; } .brand { gap: 8px; } .brand-mark { width: 43px; height: 43px; flex-basis: 43px; } .brand-name { font-size: 12px; letter-spacing: .10em; } .brand-name small { font-size: 6px; letter-spacing: .18em; } .main-nav { gap: 10px; } .main-nav > a { font-size: 12px; } }
+@media (max-width: 380px) { .brand-mark { width: 39px; height: 39px; flex-basis: 39px; } .brand-name { font-size: 11px; gap: 4px; } .brand-name small { font-size: 5.5px; } }
