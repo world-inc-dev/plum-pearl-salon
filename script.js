@@ -1,9 +1,62 @@
-const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');
-menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'×':'☰'});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰'}));
-document.getElementById('year').textContent=new Date().getFullYear();
-const dateInput=document.querySelector('input[name="date"]');const today=new Date();dateInput.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().split('T')[0];
-document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.currentTarget).entries());const status=document.getElementById('formStatus');const salonPhone='256757773547';const message=`Hello Plum & Pearl Salon, I would like to request an appointment.%0AName: ${encodeURIComponent(data.name)}%0APhone: ${encodeURIComponent(data.phone)}%0AService: ${encodeURIComponent(data.service)}%0APreferred date: ${encodeURIComponent(data.date)}%0APreferred time: ${encodeURIComponent(data.time)}%0ANotes: ${encodeURIComponent(data.notes||'None')}`;
-if(salonPhone){window.open(`https://wa.me/${salonPhone}?text=${message}`,'_blank','noopener');status.textContent='Your WhatsApp message is ready. Please send it to complete your request.';}
-else{const requests=JSON.parse(localStorage.getItem('pp_demo_requests')||'[]');requests.push({...data,createdAt:new Date().toISOString(),status:'Awaiting contact setup'});localStorage.setItem('pp_demo_requests',JSON.stringify(requests));status.textContent='Demo request saved in this browser. Please send the WhatsApp message to complete your appointment request.';e.currentTarget.reset();dateInput.min=new Date().toISOString().split('T')[0];}
-});
+const menuButton = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.main-nav');
+
+function closeMenu() {
+  if (!menuButton || !nav) return;
+  nav.classList.remove('open');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', 'Open navigation menu');
+  menuButton.textContent = '☰';
+}
+
+if (menuButton && nav) {
+  menuButton.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    menuButton.textContent = open ? '×' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') closeMenu();
+  });
+  document.addEventListener('click', event => {
+    if (nav.classList.contains('open') && !nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
+  });
+}
+
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
+
+const dateInput = document.querySelector('input[name="date"]');
+const today = new Date();
+const todayLocal = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split('T')[0];
+if (dateInput) dateInput.min = todayLocal;
+
+const bookingForm = document.getElementById('bookingForm');
+if (bookingForm) {
+  bookingForm.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!bookingForm.reportValidity()) return;
+
+    const data = Object.fromEntries(new FormData(bookingForm).entries());
+    const status = document.getElementById('formStatus');
+    const message = [
+      'Hello Plum & Pearl Salon, I would like to request an appointment.',
+      'Name: ' + data.name,
+      'Phone: ' + data.phone,
+      'Service: ' + data.service,
+      'Preferred date: ' + data.date,
+      'Preferred time: ' + data.time,
+      'Notes: ' + (data.notes || 'None')
+    ].join('\n');
+
+    const whatsappUrl = 'https://wa.me/256757773547?text=' + encodeURIComponent(message);
+    const opened = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    if (status) {
+      status.textContent = opened
+        ? 'WhatsApp has opened with your appointment details. Please send the message to complete your request. Your appointment is not confirmed until the salon replies.'
+        : 'Your browser blocked the WhatsApp window. Please use the WhatsApp contact link below to send your appointment request.';
+    }
+  });
+}
