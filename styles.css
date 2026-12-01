@@ -5,14 +5,14 @@
 /* Plum & Pearl brand refresh */
 :root{--plum:#4b1238;--plum2:#6c1c50;--gold:#c6a16a;--gold-light:#e8d5b3;--pearl:#fffaf4}
 .hero{overflow:hidden;background:#24101f}
-.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.54}
-.hero-shade{background:linear-gradient(90deg,rgba(35,10,29,.94) 0%,rgba(54,15,42,.82) 48%,rgba(54,15,42,.25) 100%)}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.96;filter:none;transform:scale(1.015)}
+.hero-shade{background:linear-gradient(90deg,rgba(35,10,29,.34) 0%,rgba(54,15,42,.18) 48%,rgba(54,15,42,.04) 100%)}
 .whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:40;background:#187a50;color:white;padding:13px 18px;border-radius:30px;font:700 11px "DM Sans",sans-serif;box-shadow:0 8px 24px #160d1c44}
 @media(max-width:680px){.hero-video{object-position:58% center}.whatsapp-float{right:12px;bottom:12px;padding:12px 15px}}
 
 .quote-band{position:relative;overflow:hidden;isolation:isolate}
-.band-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;z-index:-2}
-.quote-band:before{content:"";position:absolute;inset:0;background:rgba(48,13,39,.78);z-index:-1}
+.band-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.88;filter:none;z-index:-2}
+.quote-band:before{content:"";position:absolute;inset:0;background:rgba(48,13,39,.28);z-index:-1}
 .quote-band-content{position:relative;z-index:1}
 
 
@@ -111,4 +111,18 @@ footer {
   .service-card, .booking-form {
     background: rgba(255,255,255,.72);
   }
+}
+
+
+/* Keep uploaded salon footage vivid and unobstructed */
+.hero-video, .band-video {
+  filter: none !important;
+  -webkit-filter: none !important;
+}
+.hero-video { opacity: .96 !important; }
+.band-video { opacity: .88 !important; }
+.hero-shade { pointer-events: none; }
+@media (max-width: 680px) {
+  .hero-video { object-position: 58% center; opacity: .96 !important; }
+  .band-video { opacity: .88 !important; }
 }
