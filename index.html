@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#32172d">
-  <meta name="description" content="Plum & Pearl Salon — a considered beauty experience in Kampala, Uganda. Explore services and request an appointment.">
+  <meta name="description" content="Discover Plum & Pearl Salon in Makerere Kavule, Kampala. Explore unisex hair, barbering, skincare, nails, makeup and grooming services, and request an appointment.">
+  <meta name="author" content="Plum & Pearl Salon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plum & Pearl Salon | Kampala">
+  <meta property="og:description" content="Thoughtful hair, grooming and beauty care in Makerere Kavule, Kampala.">
+  <meta name="robots" content="index, follow">
   <title>Plum & Pearl | Home of Beauty — Kampala</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,8 +22,8 @@
     <a class="brand" href="#home" aria-label="Plum and Pearl Salon home">
       <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M18 45V19h9c7 0 11 3.5 11 9s-4 9-11 9h-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 45V19h3c7 0 11 3.5 11 9s-4 9-11 9h-3" fill="none" stroke="#c6a16a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 11v5M32 48v5" stroke="#c6a16a" stroke-width="1.3"/></svg></span><span class="brand-name"><span class="brand-plum">PLUM</span> <i>&</i> <span class="brand-pearl">PEARL</span><small>UNISEX SALON · KAMPALA</small></span>
     </a>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="main-nav">
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="primaryNav" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="primaryNav" aria-label="Main navigation">
       <a href="#home">Home</a><a href="#about">Our story</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
       <a class="nav-cta" href="#booking">Book an appointment <span>↗</span></a>
     </nav>
@@ -61,7 +66,15 @@
       <p class="fine-print">Service availability and final pricing are confirmed by the salon when your appointment is requested.</p>
     </section>
 
-    <section class="quote-band"><video class="band-video" autoplay muted loop playsinline><source src="assets/snaptik_7680496352609996052_hd.mp4" type="video/mp4"></video><div class="quote-band-content"><div class="quote-mark">25%</div><p>Special salon discount</p><span>ASK THE SALON ABOUT TERMS & ELIGIBLE SERVICES</span></div></section>
+    <section class="why-us section-pad" aria-labelledby="whyTitle">
+      <div class="section-heading"><div><p class="eyebrow">THE PLUM & PEARL DIFFERENCE</p><h2 id="whyTitle">Care that feels <em>considered.</em></h2></div><p>A welcoming salon experience built around personal style, thoughtful service and the details that matter.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><span class="benefit-number">01</span><h3>Beauty in one place</h3><p>Hair, barbering, skincare, nails, makeup and grooming in one unisex studio.</p></article>
+        <article class="benefit-card"><span class="benefit-number">02</span><h3>Your style, your way</h3><p>Share the look or service you have in mind so the team can understand what you need.</p></article>
+        <article class="benefit-card"><span class="benefit-number">03</span><h3>A personal welcome</h3><p>Get in touch before your visit to discuss availability, service details and pricing.</p></article>
+      </div>
+    </section>
+    <section class="quote-band"><video class="band-video" autoplay muted loop playsinline aria-hidden="true"><source src="assets/snaptik_7680496352609996052_hd.mp4" type="video/mp4"></video><div class="quote-band-content"><p class="eyebrow">PLUM & PEARL · KAMPALA</p><p class="quote-message">A little time for yourself can make all the difference.</p><a class="button button-plum" href="#booking">Plan your visit <span>↗</span></a></div></section>
 
     <section class="gallery section-pad" id="gallery">
       <div class="section-heading"><div><p class="eyebrow">THE DETAILS MATTER</p><h2>A glimpse of <em>the glow</em></h2></div><p>A glimpse into the Plum & Pearl salon and beauty studio in Makerere Kavule.</p></div>
@@ -88,18 +101,33 @@
       </form>
     </section>
 
-    <section class="contact section-pad" id="contact">
-      <div class="contact-heading"><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h2>Come say <em>hello.</em></h2></div>
-      <div class="contact-grid">
-        <div><span class="contact-label">FIND US</span><h3>Makerere Kavule</h3><p>Next to Tosha Petrol Station, Kampala, Uganda.</p></div>
-        <div><span class="contact-label">CALL OR WHATSAPP</span><h3>+256 757 773 547</h3><p>Call or WhatsApp for enquiries and bookings.</p></div>
-        <div><span class="contact-label">OPENING HOURS</span><h3>@plumpearlbeautystudio</h3><p>Follow the salon for styles, beauty updates and offers.</p><p><a href="https://www.instagram.com/plumpearlbeautystudio/" target="_blank" rel="noopener">Instagram ↗</a> &nbsp; <a href="https://www.tiktok.com/@plumpearlbeautystudio" target="_blank" rel="noopener">TikTok ↗</a></p></div>
+    <section class="faq section-pad" id="faq" aria-labelledby="faqTitle">
+      <div class="section-heading"><div><p class="eyebrow">GOOD TO KNOW</p><h2 id="faqTitle">A few helpful <em>answers.</em></h2></div><p>Everything you need to know before reaching out or requesting your visit.</p></div>
+      <div class="faq-list">
+        <details><summary>How do I book an appointment?</summary><p>Complete the appointment request form. It opens WhatsApp with your details ready to send. Your appointment is not confirmed until the salon replies.</p></details>
+        <details><summary>Can I ask about prices before visiting?</summary><p>Yes. Prices depend on the service and what you need. Contact the salon on WhatsApp for current pricing and service details.</p></details>
+        <details><summary>Where is Plum & Pearl Salon?</summary><p>We are in Makerere Kavule, next to Tosha Petrol Station, Kampala, Uganda. Use the directions link in the contact section to find the location.</p></details>
+        <details><summary>Do you offer services for everyone?</summary><p>Plum & Pearl is a unisex salon offering a range of hair, grooming and beauty services. Contact the team if you are unsure which service is right for your request.</p></details>
+        <details><summary>What are your opening hours?</summary><p>Please contact the salon to confirm the latest opening hours and availability before travelling.</p></details>
       </div>
-      <div class="contact-bottom"><span>PLUM & PEARL SALON · KAMPALA</span><a href="https://wa.me/256757773547">WhatsApp us ↗</a></div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-heading"><p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p><h2>Come say <em>hello.</em></h2><p class="contact-intro">Questions about a service, pricing or availability? Reach out and the salon team will be happy to help.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><span class="contact-label">VISIT THE SALON</span><h3>Makerere Kavule</h3><p>Next to Tosha Petrol Station, Kampala, Uganda.</p><a href="https://www.google.com/maps/search/?api=1&query=Makerere+Kavule+next+to+Tosha+Petrol+Station+Kampala+Uganda" target="_blank" rel="noopener">Get directions ↗</a></div>
+        <div class="contact-card"><span class="contact-label">CALL OR WHATSAPP</span><h3>+256 757 773 547</h3><p>For enquiries, service details and appointment requests.</p><a href="https://wa.me/256757773547" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div>
+        <div class="contact-card"><span class="contact-label">HOURS & SOCIAL</span><h3>Plan your visit</h3><p>Contact the salon to confirm today's opening hours and availability.</p><p class="social-links"><a href="https://www.instagram.com/plumpearlbeautystudio/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@plumpearlbeautystudio" target="_blank" rel="noopener">TikTok ↗</a></p></div>
+      </div>
+      <div class="map-panel">
+        <div><span class="contact-label">FIND YOUR WAY</span><h3>Visit us in Makerere Kavule.</h3><p>Next to Tosha Petrol Station, Kampala, Uganda.</p><a class="button button-gold" href="https://www.google.com/maps/search/?api=1&query=Makerere+Kavule+next+to+Tosha+Petrol+Station+Kampala+Uganda" target="_blank" rel="noopener">Open directions <span>↗</span></a></div>
+        <div class="map-placeholder" role="img" aria-label="Map directions to Makerere Kavule, next to Tosha Petrol Station, Kampala"><span>MAKERERe KAVULE</span><b>PLUM & PEARL</b><small>NEXT TO TOSHA PETROL STATION</small></div>
+      </div>
+      <div class="contact-bottom"><span>PLUM & PEARL SALON · KAMPALA</span><a href="https://wa.me/256757773547" target="_blank" rel="noopener">WhatsApp us ↗</a></div>
     </section>
   </main>
 
-  <a class="whatsapp-float" href="https://wa.me/256757773547" target="_blank" rel="noopener">WhatsApp · +256 757 773 547</a><footer><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M18 45V19h9c7 0 11 3.5 11 9s-4 9-11 9h-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 45V19h3c7 0 11 3.5 11 9s-4 9-11 9h-3" fill="none" stroke="#c6a16a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 11v5M32 48v5" stroke="#c6a16a" stroke-width="1.3"/></svg></span><span class="brand-name"><span class="brand-plum">PLUM</span> <i>&</i> <span class="brand-pearl">PEARL</span><small>UNISEX SALON · KAMPALA</small></span></a><p>Beauty, with intention.</p><span>© <span id="year"></span> Plum & Pearl Salon. All rights reserved.</span><span class="crafted">A digital experience by <b>Bridan Digital</b></span></footer>
+  <a class="whatsapp-float" href="https://wa.me/256757773547" target="_blank" rel="noopener" aria-label="Chat with Plum and Pearl Salon on WhatsApp">WhatsApp · +256 757 773 547</a><footer><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M18 45V19h9c7 0 11 3.5 11 9s-4 9-11 9h-3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M37 45V19h3c7 0 11 3.5 11 9s-4 9-11 9h-3" fill="none" stroke="#c6a16a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 11v5M32 48v5" stroke="#c6a16a" stroke-width="1.3"/></svg></span><span class="brand-name"><span class="brand-plum">PLUM</span> <i>&</i> <span class="brand-pearl">PEARL</span><small>UNISEX SALON · KAMPALA</small></span></a><p>Beauty, with intention.</p><span>© <span id="year"></span> Plum & Pearl Salon. All rights reserved.</span><span class="crafted">A digital experience by <b>Bridan Digital</b></span></footer>
   <script src="script.js"></script>
 </body>
 </html>
