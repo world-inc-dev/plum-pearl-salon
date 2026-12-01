@@ -126,3 +126,86 @@ footer {
   .hero-video { object-position: 58% center; opacity: .96 !important; }
   .band-video { opacity: .88 !important; }
 }
+
+
+/* Refined clear-white glass over the confirmed salon footage */
+.hero {
+  background: #f8f5f8;
+}
+.hero-video {
+  opacity: 1 !important;
+  filter: none !important;
+  -webkit-filter: none !important;
+}
+.hero-shade {
+  background: linear-gradient(90deg, rgba(255,255,255,.10) 0%, rgba(255,255,255,.035) 58%, rgba(255,255,255,0) 100%) !important;
+}
+.hero-content {
+  margin-left: 7%;
+  padding: 48px clamp(24px, 4vw, 58px);
+  max-width: 650px;
+  border: 1px solid rgba(255,255,255,.82);
+  border-radius: 24px;
+  background: rgba(255,255,255,.70);
+  box-shadow: 0 18px 55px rgba(38,17,35,.16), inset 0 1px 0 rgba(255,255,255,.95);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+  backdrop-filter: blur(16px) saturate(145%);
+  color: #32172d;
+}
+.hero-content .eyebrow.light,
+.hero-content .hero-copy,
+.hero-content .hero-note,
+.hero-content .light-link {
+  color: #4b1238;
+}
+.hero h1 { color: #32172d; }
+.hero h1 em { color: #986b43; }
+.hero-content .hero-note { font-weight: 700; }
+.hero-stamp {
+  background: rgba(255,255,255,.56);
+  border: 1px solid rgba(255,255,255,.88);
+  color: #4b1238;
+  box-shadow: 0 12px 35px rgba(35,12,31,.14);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.quote-band {
+  background: transparent;
+  min-height: 260px;
+  display: grid;
+  place-items: center;
+  padding: 64px 20px;
+}
+.band-video {
+  opacity: 1 !important;
+  filter: none !important;
+  -webkit-filter: none !important;
+  z-index: -2;
+}
+.quote-band:before {
+  background: rgba(255,255,255,.12);
+}
+.quote-band-content {
+  padding: 26px 42px;
+  border: 1px solid rgba(255,255,255,.82);
+  border-radius: 22px;
+  background: rgba(255,255,255,.70);
+  color: #32172d;
+  box-shadow: 0 16px 45px rgba(38,17,35,.15);
+  -webkit-backdrop-filter: blur(15px) saturate(150%);
+  backdrop-filter: blur(15px) saturate(150%);
+}
+.quote-band-content .quote-mark { color: #8c5b35; }
+.quote-band-content p { color: #32172d; }
+.quote-band-content span { color: #68445a; }
+@media(max-width:680px) {
+  .hero-content {
+    margin: 24px 6%;
+    padding: 30px 22px;
+    max-width: none;
+    border-radius: 20px;
+  }
+  .hero { min-height: 700px; }
+  .hero-stamp { display: none; }
+  .quote-band-content { padding: 24px 22px; width: min(92%, 420px); }
+}
