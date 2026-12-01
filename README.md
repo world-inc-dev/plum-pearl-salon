@@ -1,33 +1,29 @@
-# Plum & Pearl Salon — Standalone Website
+# Plum & Pearl — Home of Beauty
 
-A responsive static website concept for Plum & Pearl Salon, Kampala, Uganda, prepared by Bridan Digital.
+Premium unisex salon and beauty studio website for Makerere Kavule, Kampala, Uganda. Built by Bridan Digital.
 
-## Preview locally
-1. Extract the ZIP.
-2. Open `index.html` in a modern browser.
+## Business details used
+- Location: Makerere Kavule, next to Tosha Petrol Station, Kampala, Uganda
+- Call / WhatsApp: +256 757 773 547
+- Instagram: @plumpearlbeautystudio
+- TikTok: @plumpearlbeautystudio
+- Services: hair artistry and styling; executive gentlemen's barbering; advanced skincare and facials; nails and hand-foot care; professional makeup and brows; body wellness and hair removal; bridal care
+- Promotion: flyer advertises 25% discount; customer should confirm terms and eligible services with the salon
 
-For a local development server, run:
-```bash
-python3 -m http.server 8000
-```
-Then visit http://localhost:8000.
+## Website
+Responsive single-page salon website with service catalogue, salon video backgrounds, contact links, location directions and WhatsApp appointment request form.
 
-## Included
-- Responsive customer-facing salon website
-- Home, story, services, gallery, booking and contact sections
-- Appointment request form with browser-local demo storage
-- Mobile navigation
-- SEO title and description
-- Editable content and clear placeholders
+The appointment form opens WhatsApp with the customer's details pre-filled. The salon confirms the appointment directly. It is not a staff-managed booking database.
 
-## Important before going live
-This is a front-end demonstration, not a deployed or production booking system.
-- Replace placeholder contact information, exact address, opening hours and service prices.
-- Add the salon's approved phone/WhatsApp number in `script.js` (`salonPhone`) using international digits only, e.g. `2567XXXXXXXX`.
-- Replace moodboard/gallery images with salon-owned or licensed images.
-- Connect the booking form to a secure backend or booking provider if the salon needs staff-managed bookings across devices.
-- Add a real map embed and verified social links once supplied.
-- Set up hosting and a domain.
+## Deploy with GitHub Pages
+1. Open repository **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. The included workflow deploys the site whenever changes are pushed to `main`.
+4. Check **Actions** for the deployment result. The public address will be:
+   https://world-inc-dev.github.io/plum-pearl-salon/
 
-## Admin
-No production admin dashboard or authentication is included in this static demo. Appointment requests without WhatsApp configured are stored only in the visitor's browser and are not sent to salon staff. A secure admin/booking backend should be implemented as a separate production phase.
+## Before public launch
+- Confirm exact salon hours, service prices, discount terms and all listed services.
+- Confirm social profile links and that the supplied TikTok account is the official one.
+- Replace or supplement the short compressed background video loops with approved high-resolution salon footage.
+- Add a real booking backend/admin dashboard only if the salon wants bookings stored and managed centrally.
